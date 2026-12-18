@@ -6,5 +6,6 @@ resource "azurerm_virtual_network" "vnet" {
   address_space = [ "10.30.0.0/16" ]
   tags = {
     purpose = "demo"
+    git = "true"
   }
 }
